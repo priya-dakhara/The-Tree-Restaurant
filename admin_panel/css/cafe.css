@@ -1,0 +1,54 @@
+.team {
+  background-color: #ffff;
+  color: #fff;
+  text-align: center;
+  padding: 50px 20px;
+  font-family: Arial, sans-serif;
+}
+
+.team .subtitle {
+  color: #aaa;
+  font-size: 20px;
+  letter-spacing: 2px;
+  /* margin-bottom: 10px; */
+}
+
+.team h2 {
+  font-size: 40px;
+  margin-bottom: 40px;
+}
+
+.team-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 cards per row */
+  gap: 20px;
+  justify-items: center;
+}
+
+.team-member {
+  background-color: #111;
+  padding: 20px;
+  border-radius: 10px;
+  width: 150px;
+  /* remove any height property if you had one */
+}
+
+
+.team-member img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.team-member h3 {
+  font-size: 20px;
+  margin: 5px 0;
+}
+
+.team-member p {
+  display: block;       /* make sure it's showing */
+  color: #2d8d36;       /* goldish color */
+  font-size: 14px;
+  margin-top: 5px;      /* little gap below the name */
+  margin-bottom: 0;
+}

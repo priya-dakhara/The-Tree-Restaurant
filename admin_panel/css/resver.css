@@ -1,0 +1,60 @@
+.hero {
+      background: url('forregi.jpg') center/cover no-repeat;
+      padding: 100px 20px;
+      color: #ffff;
+      height: 600px;
+    }
+    .hero h1 {
+        margin:0;
+        margin-top: 90px; 
+        font-size:90px;
+    }
+    .breadcrumb a {
+        color:#ffff;
+       font-size: 30px; 
+       text-decoration:none;
+    }
+
+/* form */
+
+.reservation-section {
+  background: black;
+  padding:50px 20px;
+  color:#ffff;
+  text-align:center;
+}
+.reservation-form {
+  max-width:700px;
+  /* background-color: #0000; */
+  margin:0 auto;
+}
+.reservation-form .row {
+  display:flex;
+  gap:10px;
+  margin-bottom:10px;
+}
+.reservation-form input,
+.reservation-form select {
+  flex:1;
+  padding:10px;
+  border:1px solid #444;
+  background-color: #0000;
+  color:#ffff;
+}
+option{
+  color: black;
+}
+.reservation-form .btn {
+  background:#03791c;
+  border:none;
+  color:#ffff;
+  padding:20px 40px;
+  border-radius:4px;
+  cursor:pointer;
+  margin-top:15px;
+  margin-left: 240px;
+  /* background-color: #0000; */
+  font-size: 17px;
+}
+.reservation-form .btn:hover {background:#03791c}
+

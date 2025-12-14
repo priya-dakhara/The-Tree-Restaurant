@@ -1,0 +1,71 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+    color: black;
+    color: #2d4f3f;
+    background-image: url("login.webp");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.sub_manu2{
+    width: 80%;
+    background-color: #ffff;
+    opacity: 0.9;
+    height: 198.5%;
+    color: #000000;
+    margin: 10px 20px 10px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 15%;
+    color: #263238;
+}
+.box2{
+    width: 450px;
+    height: auto;
+    border-radius: 5px;
+    border: 1px solid #ECEFF1;
+    text-align: center;
+    box-shadow: 4px 4px 8px 8px rgb(211, 210, 210);
+    background-color: #ffff;
+    padding: 20px 20px 20px 20px;
+    opacity: 1;
+}
+h2{
+    margin-bottom: 50px;
+    opacity: 1;
+}
+#h3{
+    margin-bottom: 30px;
+    opacity: 1;
+}
+.btn{
+    background-color: #2d4f3f;
+    border: 1px solid #263238;
+    color: #ffff;
+    font-size: 18px;
+    border-radius: 5px;
+    padding: 15px 40px 15px 40px;
+    margin-top: 20px;
+    opacity: 1;
+}
+.btn1{
+    background-color: #2d4f3f;
+    border: 1px solid #263238;
+    color: #ffff;
+    font-size: 18px;
+    border-radius: 5px;
+    margin-top: 20px;
+    margin-left: 20px;
+    padding: 13px 40px 13px 40px;
+    opacity: 1;
+}

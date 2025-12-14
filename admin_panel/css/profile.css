@@ -1,0 +1,45 @@
+ body { 
+    font-family: Arial, sans-serif; 
+    margin: 20px; 
+    background-image: url('login.webp');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.profile-box { 
+    width: 70%; 
+    margin: auto; 
+    border: 1px solid #ccc; 
+    padding: 20px; 
+    background-color: #ffff;
+    opacity: 0.9;
+    border-radius: 8px; 
+}
+h2 { 
+    color: darkblue; 
+}
+table { 
+    width: 100%; 
+    border-collapse: collapse; 
+    margin-top: 20px; 
+}
+th, td { 
+    border: 1px solid #ccc; 
+    padding: 10px; 
+    text-align: center; 
+}
+th { 
+    background: #f4f4f4; 
+}
+.confirmed { 
+    color: green; 
+    font-weight: bold; 
+}
+.pending { 
+    color: orange; 
+    font-weight: bold; 
+}
+.cancelled { 
+    color: red; 
+    font-weight: bold; 
+}
